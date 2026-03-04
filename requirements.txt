@@ -1,0 +1,45 @@
+# FastAPI & Server
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+python-multipart==0.0.6
+
+# HTTP & Networking
+httpx==0.26.0
+requests==2.31.0
+
+# Browser Automation
+playwright==1.41.0
+
+# HTML Parsing
+beautifulsoup4==4.12.3
+lxml==5.1.0
+
+# JWT Handling
+PyJWT==2.8.0
+cryptography==42.0.0
+
+# GraphQL
+graphql-core==3.2.3
+
+# Vector Database
+chromadb==0.4.22
+chromadb-hnsw-lib==0.1.1
+
+# AI/LLM Integration
+openai==1.10.0
+
+# Async
+aiofiles==23.2.1
+
+# Utilities
+python-dotenv==1.0.1
+pydantic==2.5.3
+pydantic-settings==2.1.0
+python-dateutil==2.8.2
+
+# Logging
+loguru==0.7.2
+
+# Security (for safe handling)
+ MarkupSafe==2.1.5
+
